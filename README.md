@@ -77,13 +77,48 @@ Makaralı hattan aldığı kasayı SSDrive’ın üzerine yerleştiriyor. Tutucu
 
 <h2 align="center">İşletmeler için Geliştirdiğim Yazılımlar</h2>
 
-Servis ekipleri bu uygulamalarla iş emirlerini, stok hareketlerini ve satışları takip ediyor. Arayüzlerde React ve TypeScript, sunucuda Node.js ve SQL kullanıyorum.
+<p align="center">Servis, stok ve satış yönetimi için geliştirdiğim uygulamalar<br><sub>React &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; SQL</sub></p>
 
-- **[Kaynar Motor](https://github.com/salih12s/KaynarMotor)** · QR kodla servis geçmişi, parça stoku ve ikinci el satışları. [Canlı site](https://kaynarmotor.com.tr)
-- **[Demirkan Motorlu Araçlar](https://github.com/salih12s/DemirkanMotorluAraclar)** · Servis, satış ve cari hesap yönetimiyle bağlantılı ürün vitrini. [Canlı site](https://demirkanmotorluaraclar.com)
-- **[Bayi Teknik Servis](https://github.com/salih12s/BayiTeknikServisYonetimi)** · Cihaz kabulü, atölye ve saha ekipleri arasında anlık durum güncellemeleri, PDF ve Excel raporları.
+<table>
+<tr>
+<td width="38%" align="center" valign="middle"><a href="https://github.com/salih12s/KaynarMotor"><img src="https://raw.githubusercontent.com/salih12s/KaynarMotor/main/docs/demo/02-servis.gif" width="330" alt="Kaynar Motor’da iş emri açılması ve QR kodla servis geçmişinin görüntülenmesi"></a></td>
+<td>
 
-<sub>Ticari projelerin dokümantasyonunda temsili müşteri verileri kullanıyorum.</sub>
+### [Kaynar Motor](https://github.com/salih12s/KaynarMotor) · Bayi ve servis yönetimi
+
+Servis ekibi iş emirlerini, yedek parça stoklarını ve ikinci el motosiklet satışlarını tek panelden yönetiyor. Müşteriler, plakaya özel **QR kodu** okutarak motosikletlerinin servis geçmişine ulaşabiliyor.
+
+[Kaynak kod](https://github.com/salih12s/KaynarMotor) · [Servis demosu](https://github.com/salih12s/KaynarMotor/blob/main/docs/demo/02-servis.gif) · [Canlı site](https://kaynarmotor.com.tr)
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle"><a href="https://github.com/salih12s/DemirkanMotorluAraclar"><img src="https://raw.githubusercontent.com/salih12s/DemirkanMotorluAraclar/main/docs/demo/01-stok-vitrin-senkronu.gif" width="330" alt="Demirkan Motorlu Araçlar’da aksesuar satışının stok ve dijital vitrine yansıması"></a></td>
+<td>
+
+### [Demirkan Motorlu Araçlar](https://github.com/salih12s/DemirkanMotorluAraclar) · Satış ve dijital vitrin
+
+Bayi bir aksesuar satışı kaydettiğinde **stok ve dijital vitrin** birlikte güncelleniyor. Servis ekibi aynı panelde iş emirlerini, müşteri hesaplarını ve tahsilatları takip ediyor.
+
+[Kaynak kod](https://github.com/salih12s/DemirkanMotorluAraclar) · [Stok demosu](https://github.com/salih12s/DemirkanMotorluAraclar/blob/main/docs/demo/01-stok-vitrin-senkronu.gif) · [Canlı site](https://demirkanmotorluaraclar.com)
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle"><a href="https://github.com/salih12s/BayiTeknikServisYonetimi"><img src="https://raw.githubusercontent.com/salih12s/BayiTeknikServisYonetimi/main/docs/screenshots/workshop-tracking.png" width="330" alt="Bayi Teknik Servis uygulamasının atölye takip ekranı"></a></td>
+<td>
+
+### [Bayi Teknik Servis](https://github.com/salih12s/BayiTeknikServisYonetimi) · Atölye ve saha takibi
+
+Servis ve atölye ekipleri, cihazın kabulünden teslimine kadar durum değişikliklerini **anlık olarak** görüyor. Saha ekipleri kayıtlara fotoğraf ekleyebiliyor. Yöneticiler PDF ve Excel raporları alabiliyor.
+
+[Kaynak kod](https://github.com/salih12s/BayiTeknikServisYonetimi) · [Ekran görüntüleri](https://github.com/salih12s/BayiTeknikServisYonetimi/tree/main/docs/screenshots) · [Sistem mimarisi](https://github.com/salih12s/BayiTeknikServisYonetimi#sistem-mimarisi)
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>Demolarda ve ekran görüntülerinde temsili müşteri verileri kullanılmıştır.</sub></p>
 
 <details>
 <summary><strong>Diğer yazılım projeleri ve kullandığım teknolojiler</strong></summary>
