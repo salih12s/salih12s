@@ -1,129 +1,87 @@
-<div align="center">
-
 # Hüseyin Salih Saydam
 
-**Bilgisayar Mühendisi | Robotik, Endüstriyel Otomasyon ve Yazılım Geliştirme**
+**Bilgisayar Mühendisi · Robotik ve yazılım geliştirme**
 
-Robotik sistemler, endüstriyel kontrol ve işletmelere yönelik yazılım çözümleri geliştiriyorum.
+Depo robotlarının palete nasıl yanaştığını, engellerin çevresinden nasıl geçtiğini ve yükü nasıl aktardığını simülasyonda inceliyorum. Ekim 2025’ten beri işletmeler için servis, satış ve stok yönetimi uygulamaları da geliştiriyorum.
 
-[LinkedIn](https://www.linkedin.com/in/huseyin-salih-saydam/) · [GitHub Depolarım](https://github.com/salih12s?tab=repositories)
+[Robotik portföyüm](https://salihsydm.com/) · [LinkedIn](https://www.linkedin.com/in/huseyin-salih-saydam/) · [Tüm depolar](https://github.com/salih12s?tab=repositories)
 
-</div>
+## SS serisi · Depo robotları
 
-## Hakkımda
-
-Tarsus Üniversitesi Bilgisayar Mühendisliği mezunuyum. Ekim 2025'ten bu yana freelance olarak işletmelerin servis, satış, stok ve saha operasyonlarına yönelik full-stack uygulamalar geliştiriyorum.
-
-Yazılım geliştirme deneyimimi robotik, endüstriyel otomasyon ve gömülü sistemlerle birleştirerek PLC kontrollü üretim sistemleri, endüstriyel robot hücreleri ve otonom mobil robot prototipleri üzerinde çalışıyorum. Sistem mimarisi, kontrol mantığı, haberleşme, test ve simülasyon odaklı projeler geliştiriyorum.
-
-## Robotik ve endüstriyel otomasyon
+Üç proje de tasarım ve simülasyon aşamasında. Aşağıdaki ölçümler simülasyon kayıtlarından geliyor. Fiziksel prototip testleri henüz yapılmadı.
 
 <table>
 <tr>
-<td width="34%"><a href="https://github.com/salih12s/SSRoboticCell"><img src="https://raw.githubusercontent.com/salih12s/SSRoboticCell/main/media/station.jpg" alt="SSRoboticCell — RobotStudio üretim hücresi" width="260"></a></td>
+<td width="38%"><a href="https://github.com/salih12s/SSLift"><img src="https://raw.githubusercontent.com/salih12s/SSLift/main/docs/kosu.webp" width="330" alt="SSLift paleti buluyor, kaldırıyor ve hedefe bırakıyor"></a></td>
 <td>
 
-### [SSRoboticCell — Robotik Üretim Hücresi](https://github.com/salih12s/SSRoboticCell)
+### [SSLift](https://github.com/salih12s/SSLift) · Otonom palet taşıma
 
-ABB IRB 1200 ile konveyörden parça alma, CNC besleme ve kalite sinyaline göre otomatik ayrıştırma. Siemens PLC, WinCC Unified ve ABB sanal kontrolcü arasında yazılım köprüsüyle haberleşme. Tamamlanan bir simülasyon testinde 30 parçalık üretim çevrimi.
+Robot paleti derinlik kamerasıyla buluyor. Çatallar paletle hizalanmadığında geri çıkıp yeniden hizalanıyor. MuJoCo’da 100 rastgele taşıma görevini tamamladı. Ortalama bırakma hatası **11 mm** oldu.
 
-**ABB RobotStudio · RAPID · Siemens S7-1200 · TIA Portal · SCL · WinCC Unified**
-
-[Proje ve test kayıtları](https://github.com/salih12s/SSRoboticCell) · [Tanıtım videosu](https://raw.githubusercontent.com/salih12s/SSRoboticCell/main/media/SSRoboticCell-Demo.mp4)
+[Hizalama kodu](https://github.com/salih12s/SSLift/blob/main/robot/sim/gorev.py#L134-L157) · [Testler ve sınırlar](https://github.com/salih12s/SSLift/blob/main/robot/faz5.md) · [3B sunum](https://salihsydm.com/#sslift)
 
 </td>
 </tr>
 <tr>
-<td><a href="https://github.com/salih12s/SSPortal-Industrial-Automation"><img src="https://raw.githubusercontent.com/salih12s/SSPortal-Industrial-Automation/main/Screenshots/01_Main_Runtime.png" alt="SSPortal — HMI üretim ekranı" width="260"></a></td>
+<td><a href="https://github.com/salih12s/SSDrive"><img src="https://raw.githubusercontent.com/salih12s/SSDrive/main/docs/onizleme.webp" width="330" alt="SSDrive depoda yük taşırken yoluna çıkan engeli dolaşıyor"></a></td>
 <td>
 
-### [SSPortal — PLC Tabanlı Kalite Kontrol Sistemi](https://github.com/salih12s/SSPortal-Industrial-Automation)
+### [SSDrive](https://github.com/salih12s/SSDrive) · Otonom mobil robot
 
-Ağırlık ölçümüne göre ürün sınıflandırma ve otomatik ayrıştırma simülasyonu. Konveyör ve pnömatik silindir kontrolü, manuel/otomatik çalışma, üretim sayaçları, alarm teşhisi ve operatör ekranları.
+ROS 2 ile çalışan robot, SLAM ile depoyu haritalıyor ve Nav2 ile yoluna sonradan çıkan engeli dolaşıyor. Gazebo’daki boş ve **100 kg yüklü** sürüşlerde hedefteki konum hatası en fazla 12 cm oldu.
 
-**Siemens S7-1200 · TIA Portal V21 · SCL · LAD · PLCSIM · WinCC Basic**
-
-[Proje ve sistem mimarisi](https://github.com/salih12s/SSPortal-Industrial-Automation)
+[Tasarım ve testler](https://github.com/salih12s/SSDrive/blob/main/engineering/revg/README.md) · [Navigasyon testi](https://github.com/salih12s/SSDrive/blob/main/tools/navigation/run_headless.sh) · [3B sunum](https://salihsydm.com/#ssdrive)
 
 </td>
 </tr>
 <tr>
-<td><a href="https://github.com/salih12s/SmartDrive/tree/feature/v1-release"><img src="https://raw.githubusercontent.com/salih12s/SmartDrive/feature/v1-release/docs/learning/figures/v1-release/closure/factory.png" alt="SmartDrive — Isaac Sim fabrika sahnesi" width="260"></a></td>
+<td><a href="https://salihsydm.com/#ssarm"><img src="https://salihsydm.com/images/scenes/ssarm.webp" width="330" alt="SSArm altı eksenli robot kolu ve kasa aktarma istasyonu"></a></td>
 <td>
 
-### [SmartDrive — Otonom Mobil Robot (AMR)](https://github.com/salih12s/SmartDrive/tree/feature/v1-release)
+### [SSArm](https://salihsydm.com/#ssarm) · Altı eksenli robot kolu
 
-Diferansiyel sürüşlü AMR simülasyon prototipi. LiDAR, IMU, odometri, SLAM, konumlandırma ve otonom navigasyon; STM32 motor kontrol yazılımı ve taşıma görevleri için Mission Control operatör paneli.
+Makaralı hattan aldığı kasayı SSDrive’ın üzerine yerleştiriyor. Tutucu, kasanın güçlendirilmiş kenarını dört noktadan destekliyor. Bu tasarımda hedef **15 kg** brüt kasa yükü.
 
-**ROS 2 Jazzy · C/C++ · Python · STM32 · Gazebo · Isaac Sim · Nav2 · ASP.NET Core**
-
-[V1 geliştirme dalı](https://github.com/salih12s/SmartDrive/tree/feature/v1-release) · [Türkçe teknik portföy](https://github.com/salih12s/SmartDrive/blob/feature/v1-release/docs/learning/v1-technical-portfolio.md)
+[3B model ve görev videosu](https://salihsydm.com/#ssarm)
 
 </td>
 </tr>
 </table>
 
-*Bu üç çalışma mühendislik portföyü kapsamında geliştirilen simülasyon prototipleridir; fiziksel üretim hattı veya gerçek robot devreye alma çalışması değildir. Test kapsamı ve teknik sınırlar ilgili depolarda açıklanmaktadır.*
+## Endüstriyel otomasyon
 
-## Ticari yazılım projeleri
+| Simülasyon | İncelenen süreç | Kayıt |
+| --- | --- | --- |
+| [SSFactory](https://github.com/salih12s/SSFactory) | İki reçeteli içecek hattında Siemens S7-1500’den gelen üretim verilerini MQTT üzerinden alıp SQLite’a kaydetme | [Üretim kaydını oynat](https://salih12s.github.io/SSFactory/) |
+| [SSRoboticCell](https://github.com/salih12s/SSRoboticCell) | ABB IRB 1200 ile CNC besleme ve kalite sinyaline göre ayrılan 30 parçayı PLC sayaçlarıyla doğrulama | [Parti kaydı](https://github.com/salih12s/SSRoboticCell/blob/main/evidence/batch.csv) |
+| [SSPortal](https://github.com/salih12s/SSPortal-Industrial-Automation) | Siemens S7-1200 ve WinCC ile konveyördeki ürünleri ağırlığa göre ayırma | [Test sonuçları](https://github.com/salih12s/SSPortal-Industrial-Automation/blob/main/Documentation/TestResults.md) |
 
-<table>
-<tr>
-<td width="34%"><a href="https://github.com/salih12s/KaynarMotor"><img src="https://raw.githubusercontent.com/salih12s/KaynarMotor/main/docs/screenshots/03-servis.png" alt="Kaynar Motor — servis yönetim paneli" width="260"></a></td>
-<td>
+## İşletmeler için geliştirdiğim yazılımlar
 
-### [Kaynar Motor — Bayi ERP ve Dijital Vitrin](https://github.com/salih12s/KaynarMotor)
+Servis ekipleri bu uygulamalarla iş emirlerini, stok hareketlerini ve satışları takip ediyor. Arayüzlerde React ve TypeScript, sunucuda Node.js ve SQL kullanıyorum.
 
-Gerçek işletme için servis iş emirleri, QR servis geçmişi, ikinci el motosiklet satışları, stok, yatırımcı payı, cari hesap, kârlılık ve otomatik vitrin senkronizasyonu.
+- **[Kaynar Motor](https://github.com/salih12s/KaynarMotor)** · QR kodla servis geçmişi, parça stoku ve ikinci el satışları. [Canlı site](https://kaynarmotor.com.tr)
+- **[Demirkan Motorlu Araçlar](https://github.com/salih12s/DemirkanMotorluAraclar)** · Servis, satış ve cari hesap yönetimiyle bağlantılı ürün vitrini. [Canlı site](https://demirkanmotorluaraclar.com)
+- **[Bayi Teknik Servis](https://github.com/salih12s/BayiTeknikServisYonetimi)** · Cihaz kabulü, atölye ve saha ekipleri arasında anlık durum güncellemeleri, PDF ve Excel raporları.
 
-**React · TypeScript · Node.js · Express · MariaDB · Playwright**
+<sub>Ticari projelerin dokümantasyonunda temsili müşteri verileri kullanıyorum.</sub>
 
-[Kaynak kod ve demolar](https://github.com/salih12s/KaynarMotor) · [Canlı site](https://kaynarmotor.com.tr)
+<details>
+<summary><strong>Diğer yazılım projeleri ve kullandığım teknolojiler</strong></summary>
 
-</td>
-</tr>
-<tr>
-<td><a href="https://github.com/salih12s/DemirkanMotorluAraclar"><img src="https://raw.githubusercontent.com/salih12s/DemirkanMotorluAraclar/main/docs/screenshots/public-anasayfa.jpg" alt="Demirkan Motorlu Araçlar — dijital vitrin" width="260"></a></td>
-<td>
-
-### [Demirkan Motorlu Araçlar — Servis, Satış ve Stok ERP](https://github.com/salih12s/DemirkanMotorluAraclar)
-
-Müşteriye açık ürün vitrini ve işletme yönetim paneli. Servis, satış, stok, cari hesap, kullanıcı yetkilendirme ve finansal raporlama süreçlerinin bütünleşik yönetimi.
-
-**React · TypeScript · Node.js · Express · MariaDB · Material UI**
-
-[Kaynak kod ve demolar](https://github.com/salih12s/DemirkanMotorluAraclar) · [Canlı site](https://demirkanmotorluaraclar.com)
-
-</td>
-</tr>
-<tr>
-<td><a href="https://github.com/salih12s/BayiTeknikServisYonetimi"><img src="https://raw.githubusercontent.com/salih12s/BayiTeknikServisYonetimi/main/docs/screenshots/workshop-tracking.png" alt="Bayi Teknik Servis — atölye takip paneli" width="260"></a></td>
-<td>
-
-### [Bayi Teknik Servis ve Atölye Yönetimi](https://github.com/salih12s/BayiTeknikServisYonetimi)
-
-Bayi, teknik servis, atölye ve saha ekipleri için operasyon platformu. Cihaz kabulü, servis takibi, müşteri geçmişi, gerçek zamanlı durum güncellemeleri, fotoğraf yönetimi ve PDF/Excel raporları.
-
-**React · TypeScript · Node.js · MySQL/MariaDB · Socket.IO · Cloudflare R2**
-
-[Kaynak kod ve ekran görüntüleri](https://github.com/salih12s/BayiTeknikServisYonetimi)
-
-</td>
-</tr>
-</table>
-
-[Diğer yazılım projelerim](https://github.com/salih12s?tab=repositories)
-
-## Teknik yetkinlikler
+[SSCommerce](https://github.com/salih12s/SSCommerce) · [RotaApp](https://github.com/salih12s/RotaApp)
 
 | Alan | Projelerimde kullandığım teknolojiler |
 | --- | --- |
-| Endüstriyel otomasyon | Siemens S7-1200, TIA Portal, SCL, LAD, PLCSIM, WinCC |
-| Robotik | ABB RobotStudio, RAPID, ROS 2, Nav2, SLAM Toolbox, Gazebo, Isaac Sim |
+| Endüstriyel otomasyon | Siemens S7-1200, S7-1500, TIA Portal, SCL, LAD, PLCSIM, WinCC, MQTT |
+| Robotik | ABB RobotStudio, RAPID, ROS 2, Nav2, SLAM Toolbox, Gazebo, Isaac Sim, MuJoCo |
 | Gömülü sistemler | STM32, C/C++, UART, PID, encoder, ros2_control |
 | Yazılım geliştirme | C#, ASP.NET Core, JavaScript, TypeScript, Python, React, Node.js, REST API |
 | Veritabanı | PostgreSQL, MySQL, MariaDB, EF Core, Prisma |
 | Geliştirme araçları | Git, GitHub, Linux, Docker, Cloudflare, Hostinger |
+
+</details>
 
 ## Deneyim ve eğitim
 
@@ -132,12 +90,4 @@ Bayi, teknik servis, atölye ve saha ekipleri için operasyon platformu. Cihaz k
 - **Codlean Teknoloji** — Frontend Geliştirici Stajyeri
 - **Tarsus Üniversitesi** — Bilgisayar Mühendisliği
 
-## İletişim
-
-Robotik yazılım, endüstriyel otomasyon, gömülü sistemler ve yazılım geliştirme alanlarında yeni kariyer fırsatlarına açığım.
-
-**[LinkedIn üzerinden iletişime geç](https://www.linkedin.com/in/huseyin-salih-saydam/)**
-
----
-
-<sub>Ticari proje dokümantasyonunda müşteri bilgileri yerine temsili veriler kullanılmaktadır.</sub>
+Robotik yazılım, otomasyon ve full-stack geliştirme alanlarında yeni fırsatlara açığım. [LinkedIn üzerinden iletişime geçebilirsiniz.](https://www.linkedin.com/in/huseyin-salih-saydam/)
