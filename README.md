@@ -1,24 +1,36 @@
-# Hüseyin Salih Saydam
+<h1 align="center">Hüseyin Salih Saydam</h1>
 
-**Bilgisayar Mühendisi · Robotik ve full-stack yazılım geliştirme**
+<p align="center">
+  <strong>Bilgisayar Mühendisi</strong> &nbsp;·&nbsp; Robotik ve Full-Stack Yazılım Geliştirme
+</p>
 
-[Robotik portföyüm](https://salihsydm.com/) · [LinkedIn](https://www.linkedin.com/in/huseyin-salih-saydam/) · [Tüm depolar](https://github.com/salih12s?tab=repositories)
+<p align="center">
+  <a href="https://salihsydm.com/"><strong>Robotik portföyüm</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/huseyin-salih-saydam/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/salih12s?tab=repositories"><strong>Tüm depolar</strong></a>
+</p>
 
-## Hakkımda
+<p align="center">
+  <a href="https://github.com/salih12s/SSLift"><img width="32%" src="https://salihsydm.com/images/scenes/sslift.webp" alt="SSLift · Otonom palet taşıma robotu"></a>
+  <a href="https://github.com/salih12s/SSDrive"><img width="32%" src="https://salihsydm.com/images/scenes/ssdrive.webp" alt="SSDrive · Otonom mobil robot"></a>
+  <a href="https://salihsydm.com/#ssarm"><img width="32%" src="https://salihsydm.com/images/scenes/ssarm.webp" alt="SSArm · Altı eksenli robot kolu"></a>
+</p>
 
-Tarsus Üniversitesi Bilgisayar Mühendisliği mezunuyum. Depo robotları üzerine çalışıyorum. Ayrıca motosiklet bayileri ve teknik servisler için web uygulamaları geliştiriyorum.
+<h2 align="center">Hakkımda</h2>
 
-**Robotikte** en çok ilgimi çeken konu, bir robotun sensörlerden gelen bilgiyle nasıl karar verdiği. Örneğin SSLift palete eğri yaklaştığında çatalın konumuna ve yaklaşma açısına bakarak ilerlemeye ya da geri çekilip yeniden hizalanmaya karar veriyor. Farklı yüklerin ve zemin koşullarının bu manevrayı nasıl etkilediğini simülasyonda inceliyorum.
+Tarsus Üniversitesi Bilgisayar Mühendisliği mezunuyum. Depo robotları üzerine çalışıyor, motosiklet bayileri ve teknik servisler için web uygulamaları geliştiriyorum.
 
-**Yazılım tarafında** Ekim 2025’ten beri freelance çalışıyorum. Servis uygulamalarında motosiklet için iş emri açılmasından kullanılan parçaların stoktan düşülmesine kadar tüm süreci ele alıyorum. Veritabanını, API’yi ve kullanıcı arayüzünü bu iş akışına göre geliştiriyorum. Uygulamayı canlıya aldıktan sonra bakımını üstleniyor, kullanıcıların geri bildirimlerine göre iyileştiriyorum.
+**Robotikte** en çok ilgimi çeken konu, bir robotun sensör verilerine göre nasıl karar verdiği. SSLift palete eğri yaklaştığında çatalın konumuna ve yaklaşma açısına göre ya ilerliyor ya da geri çekilip yeniden hizalanıyor. Farklı yük ve zemin koşullarının bu manevrayı nasıl etkilediğini simülasyonda inceliyorum.
 
-## SS serisi · Depo robotları
+**Yazılım tarafında** Ekim 2025’ten beri freelance çalışıyorum. Servise gelen bir motosiklet için iş emri açılmasından kullanılan parçaların stoktan düşülmesine kadar her adımı uygulamada modelliyorum. Veritabanını, API’yi ve arayüzü geliştiriyor, uygulamayı yayına aldıktan sonra da bakımını üstleniyorum.
 
-Üç proje de tasarım ve simülasyon aşamasında. Aşağıdaki ölçümler simülasyon kayıtlarından geliyor. Fiziksel prototip testleri henüz yapılmadı.
+<h2 align="center">SS Serisi &nbsp;·&nbsp; Depo Robotları</h2>
+
+<p align="center">Üç proje de tasarım ve simülasyon aşamasında. Fiziksel prototip testleri henüz yapılmadı.</p>
 
 <table>
 <tr>
-<td width="38%"><a href="https://github.com/salih12s/SSLift"><img src="https://raw.githubusercontent.com/salih12s/SSLift/main/docs/kosu.webp" width="330" alt="SSLift paleti buluyor, kaldırıyor ve hedefe bırakıyor"></a></td>
+<td width="38%" align="center" valign="middle"><a href="https://github.com/salih12s/SSLift"><img src="https://raw.githubusercontent.com/salih12s/SSLift/main/docs/kosu.webp" width="330" alt="SSLift paleti buluyor, kaldırıyor ve hedefe bırakıyor"></a></td>
 <td>
 
 ### [SSLift](https://github.com/salih12s/SSLift) · Otonom palet taşıma
@@ -30,7 +42,7 @@ Robot paleti derinlik kamerasıyla buluyor. Çatallar paletle hizalanmadığınd
 </td>
 </tr>
 <tr>
-<td><a href="https://github.com/salih12s/SSDrive"><img src="https://raw.githubusercontent.com/salih12s/SSDrive/main/docs/onizleme.webp" width="330" alt="SSDrive depoda yük taşırken yoluna çıkan engeli dolaşıyor"></a></td>
+<td align="center" valign="middle"><a href="https://github.com/salih12s/SSDrive"><img src="https://raw.githubusercontent.com/salih12s/SSDrive/main/docs/onizleme.webp" width="330" alt="SSDrive depoda yük taşırken yoluna çıkan engeli dolaşıyor"></a></td>
 <td>
 
 ### [SSDrive](https://github.com/salih12s/SSDrive) · Otonom mobil robot
@@ -42,7 +54,7 @@ ROS 2 ile çalışan robot, SLAM ile depoyu haritalıyor ve Nav2 ile yoluna sonr
 </td>
 </tr>
 <tr>
-<td><a href="https://salihsydm.com/#ssarm"><img src="https://salihsydm.com/images/scenes/ssarm.webp" width="330" alt="SSArm altı eksenli robot kolu ve kasa aktarma istasyonu"></a></td>
+<td align="center" valign="middle"><a href="https://salihsydm.com/#ssarm"><img src="https://salihsydm.com/images/chapters/ssarm-1.webp" width="330" alt="SSArm kasa tutucusunun kavrama aşaması"></a></td>
 <td>
 
 ### [SSArm](https://salihsydm.com/#ssarm) · Altı eksenli robot kolu
@@ -55,7 +67,7 @@ Makaralı hattan aldığı kasayı SSDrive’ın üzerine yerleştiriyor. Tutucu
 </tr>
 </table>
 
-## Endüstriyel otomasyon
+<h2 align="center">Endüstriyel Otomasyon</h2>
 
 | Simülasyon | İncelenen süreç | Kayıt |
 | --- | --- | --- |
@@ -63,7 +75,7 @@ Makaralı hattan aldığı kasayı SSDrive’ın üzerine yerleştiriyor. Tutucu
 | [SSRoboticCell](https://github.com/salih12s/SSRoboticCell) | ABB IRB 1200 ile CNC besleme ve kalite sinyaline göre ayrılan 30 parçayı PLC sayaçlarıyla doğrulama | [Parti kaydı](https://github.com/salih12s/SSRoboticCell/blob/main/evidence/batch.csv) |
 | [SSPortal](https://github.com/salih12s/SSPortal-Industrial-Automation) | Siemens S7-1200 ve WinCC ile konveyördeki ürünleri ağırlığa göre ayırma | [Test sonuçları](https://github.com/salih12s/SSPortal-Industrial-Automation/blob/main/Documentation/TestResults.md) |
 
-## İşletmeler için geliştirdiğim yazılımlar
+<h2 align="center">İşletmeler için Geliştirdiğim Yazılımlar</h2>
 
 Servis ekipleri bu uygulamalarla iş emirlerini, stok hareketlerini ve satışları takip ediyor. Arayüzlerde React ve TypeScript, sunucuda Node.js ve SQL kullanıyorum.
 
@@ -89,11 +101,14 @@ Servis ekipleri bu uygulamalarla iş emirlerini, stok hareketlerini ve satışla
 
 </details>
 
-## Deneyim ve eğitim
+<h2 align="center">Deneyim ve Eğitim</h2>
 
 - **Freelance Full-Stack Yazılım Geliştirici** — Ekim 2025 – Günümüz
 - **Volta Motor** — BT Stajyeri
 - **Codlean Teknoloji** — Frontend Geliştirici Stajyeri
 - **Tarsus Üniversitesi** — Bilgisayar Mühendisliği
 
-Robotik yazılım, otomasyon ve full-stack geliştirme alanlarında yeni fırsatlara açığım. [LinkedIn üzerinden iletişime geçebilirsiniz.](https://www.linkedin.com/in/huseyin-salih-saydam/)
+<p align="center">
+  Robotik yazılım, otomasyon ve full-stack geliştirme alanlarında yeni fırsatlara açığım.<br>
+  <a href="https://www.linkedin.com/in/huseyin-salih-saydam/"><strong>LinkedIn üzerinden iletişime geçebilirsiniz.</strong></a>
+</p>
