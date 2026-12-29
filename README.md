@@ -1,10 +1,16 @@
 # Hüseyin Salih Saydam
 
-**Bilgisayar Mühendisi · Robotik ve yazılım geliştirme**
-
-Depo robotlarının palete nasıl yanaştığını, engellerin çevresinden nasıl geçtiğini ve yükü nasıl aktardığını simülasyonda inceliyorum. Ekim 2025’ten beri işletmeler için servis, satış ve stok yönetimi uygulamaları da geliştiriyorum.
+**Bilgisayar Mühendisi · Robotik ve full-stack yazılım geliştirme**
 
 [Robotik portföyüm](https://salihsydm.com/) · [LinkedIn](https://www.linkedin.com/in/huseyin-salih-saydam/) · [Tüm depolar](https://github.com/salih12s?tab=repositories)
+
+## Hakkımda
+
+Tarsus Üniversitesi Bilgisayar Mühendisliği mezunuyum. Depo robotları üzerine çalışıyorum. Ayrıca motosiklet bayileri ve teknik servisler için web uygulamaları geliştiriyorum.
+
+**Robotikte** en çok ilgimi çeken konu, bir robotun sensörlerden gelen bilgiyle nasıl karar verdiği. Örneğin SSLift palete eğri yaklaştığında çatalın konumuna ve yaklaşma açısına bakarak ilerlemeye ya da geri çekilip yeniden hizalanmaya karar veriyor. Farklı yüklerin ve zemin koşullarının bu manevrayı nasıl etkilediğini simülasyonda inceliyorum.
+
+**Yazılım tarafında** Ekim 2025’ten beri freelance çalışıyorum. Servis uygulamalarında motosiklet için iş emri açılmasından kullanılan parçaların stoktan düşülmesine kadar tüm süreci ele alıyorum. Veritabanını, API’yi ve kullanıcı arayüzünü bu iş akışına göre geliştiriyorum. Uygulamayı canlıya aldıktan sonra bakımını üstleniyor, kullanıcıların geri bildirimlerine göre iyileştiriyorum.
 
 ## SS serisi · Depo robotları
 
