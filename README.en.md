@@ -20,11 +20,11 @@
 
 <h2 align="center">About Me</h2>
 
-I’m a computer engineering graduate from Tarsus University. I work on warehouse robots and build web applications for motorcycle dealerships and repair shops.
+I’m a computer engineer. I design robotic systems and build software systems and web applications for businesses.
 
-**In robotics**, I’m interested in how robots make decisions from sensor data. When SSLift approaches a pallet at an angle, it uses the fork position and approach angle to decide whether to move forward or back up and realign. I simulate this maneuver under different loads and floor conditions.
+**What draws me to robotics** is seeing code translate into physical motion. I work on mobile robots, robotic arms and drones, testing mechanical designs alongside control software in simulation. Advances in **artificial intelligence** have deepened that interest. I’m exploring how AI can help robots perceive their surroundings and adapt to changing conditions.
 
-**As a freelance developer** since October 2025, I’ve built software for the full repair workflow, from opening a work order to deducting parts from inventory. I design the database, API and user interface and maintain the applications after launch.
+**I’ve worked as a freelance software developer** since October 2025. I design systems around each business’s needs, build applications from the database to the user interface, and handle deployment and maintenance.
 
 <h2 align="center">SS Series &nbsp;·&nbsp; Warehouse Robots</h2>
 
