@@ -20,11 +20,11 @@
 
 <h2 align="center">Hakkımda</h2>
 
-Tarsus Üniversitesi Bilgisayar Mühendisliği mezunuyum. Depo robotları üzerine çalışıyor, motosiklet bayileri ve teknik servisler için web uygulamaları geliştiriyorum.
+Bilgisayar mühendisiyim. Robotik sistemler tasarlıyor, işletmeler için yazılım sistemleri ve web uygulamaları geliştiriyorum.
 
-**Robotikte** en çok ilgimi çeken konu, bir robotun sensör verilerine göre nasıl karar verdiği. SSLift palete eğri yaklaştığında çatalın konumuna ve yaklaşma açısına göre ya ilerliyor ya da geri çekilip yeniden hizalanıyor. Farklı yük ve zemin koşullarının bu manevrayı nasıl etkilediğini simülasyonda inceliyorum.
+**Robotiğe** ilgimin temelinde, yazdığım kodun fiziksel dünyada harekete dönüşmesi var. Mobil robotlardan robot kollarına ve insansız hava araçlarına kadar farklı tasarımlar üzerinde çalışıyor, mekanik tasarımla kontrol yazılımını simülasyonda birlikte test ediyorum. **Yapay zekâdaki gelişmeler** bu ilgimi daha da artırdı. Özellikle robotların çevrelerini algılamak ve değişen koşullara uyum sağlamak için yapay zekâdan nasıl yararlanabileceğini araştırıyorum.
 
-**Yazılım tarafında** Ekim 2025’ten beri freelance çalışıyorum. Servise gelen bir motosiklet için iş emri açılmasından kullanılan parçaların stoktan düşülmesine kadar her adımı uygulamada modelliyorum. Veritabanını, API’yi ve arayüzü geliştiriyor, uygulamayı yayına aldıktan sonra da bakımını üstleniyorum.
+**Yazılım geliştirme** alanında Ekim 2025’ten beri freelance çalışıyorum. İşletmelerin ihtiyaçlarına göre sistem mimarisini tasarlıyor, veritabanından kullanıcı arayüzüne kadar tüm uygulamayı geliştiriyorum. Yayına alma ve bakım süreçlerini de üstleniyorum.
 
 <h2 align="center">SS Serisi &nbsp;·&nbsp; Depo Robotları</h2>
 
