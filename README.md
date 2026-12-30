@@ -1,3 +1,5 @@
+<p align="center"><strong>Türkçe</strong> &nbsp;·&nbsp; <a href="https://github.com/salih12s/salih12s/blob/main/README.en.md">English</a></p>
+
 <h1 align="center">Hüseyin Salih Saydam</h1>
 
 <p align="center">
@@ -69,11 +71,44 @@ Makaralı hattan aldığı kasayı SSDrive’ın üzerine yerleştiriyor. Tutucu
 
 <h2 align="center">Endüstriyel Otomasyon</h2>
 
-| Simülasyon | İncelenen süreç | Kayıt |
-| --- | --- | --- |
-| [SSFactory](https://github.com/salih12s/SSFactory) | İki reçeteli içecek hattında Siemens S7-1500’den gelen üretim verilerini MQTT üzerinden alıp SQLite’a kaydetme | [Üretim kaydını oynat](https://salih12s.github.io/SSFactory/) |
-| [SSRoboticCell](https://github.com/salih12s/SSRoboticCell) | ABB IRB 1200 ile CNC besleme ve kalite sinyaline göre ayrılan 30 parçayı PLC sayaçlarıyla doğrulama | [Parti kaydı](https://github.com/salih12s/SSRoboticCell/blob/main/evidence/batch.csv) |
-| [SSPortal](https://github.com/salih12s/SSPortal-Industrial-Automation) | Siemens S7-1200 ve WinCC ile konveyördeki ürünleri ağırlığa göre ayırma | [Test sonuçları](https://github.com/salih12s/SSPortal-Industrial-Automation/blob/main/Documentation/TestResults.md) |
+<table>
+<tr>
+<td width="38%" align="center" valign="middle"><a href="https://salih12s.github.io/SSFactory/"><img src="https://raw.githubusercontent.com/salih12s/SSFactory/main/assets/plan.svg" width="330" alt="SSFactory · İçecek üretim hattı"></a></td>
+<td>
+
+### [SSFactory](https://github.com/salih12s/SSFactory) · İçecek üretim hattı
+
+İki reçeteli hat simülasyonunda Siemens S7-1500’den gelen veriler MQTT üzerinden SQLite’a aktarılıyor. İki iş emrinin **124 ölçümünü** tarayıcıda adım adım izleyebilirsin.
+
+[Üretim kaydını oynat](https://salih12s.github.io/SSFactory/) · [Kabul testi](https://github.com/salih12s/SSFactory/blob/main/KABUL.md)
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle"><a href="https://github.com/salih12s/SSRoboticCell"><img src="https://raw.githubusercontent.com/salih12s/SSRoboticCell/main/media/station.jpg" width="330" alt="SSRoboticCell · Robotlu CNC besleme"></a></td>
+<td>
+
+### [SSRoboticCell](https://github.com/salih12s/SSRoboticCell) · Robotlu CNC besleme
+
+ABB IRB 1200, CNC’ye parça yüklüyor ve işlenen parçaları kalite sinyaline göre ayırıyor. Simülasyonda PLC sayaçları **30 parçalık** parti kaydıyla karşılaştırılıyor.
+
+[Parti kaydı](https://github.com/salih12s/SSRoboticCell/blob/main/evidence/batch.csv) · [Robot kodu](https://github.com/salih12s/SSRoboticCell/blob/main/rapid/PickPlaceControl.modx)
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle"><a href="https://github.com/salih12s/SSPortal-Industrial-Automation"><img src="https://raw.githubusercontent.com/salih12s/SSPortal-Industrial-Automation/main/Screenshots/01_Main_Runtime.png" width="330" alt="SSPortal · Ağırlığa göre ayırma"></a></td>
+<td>
+
+### [SSPortal](https://github.com/salih12s/SSPortal-Industrial-Automation) · Ağırlığa göre ayırma
+
+Siemens S7-1200, simülasyonda ağırlığı sınırların dışında kalan ürünleri konveyörden ayırıyor. Operatör **WinCC** ekranından kabul aralığını ayarlayıp sayaçları ve alarmları izliyor.
+
+[Test sonuçları](https://github.com/salih12s/SSPortal-Industrial-Automation/blob/main/Documentation/TestResults.md) · [Sistem mimarisi](https://github.com/salih12s/SSPortal-Industrial-Automation/blob/main/Documentation/SystemArchitecture.md)
+
+</td>
+</tr>
+</table>
 
 <h2 align="center">İşletmeler için Geliştirdiğim Yazılımlar</h2>
 
